@@ -3,7 +3,8 @@
 A frontend clone of the **Dhonu** admin dashboard by Coderthemes, built with HTML, CSS and vanilla JavaScript. I made it as a task during my onsite internship at **Content Arcade**.
 
 > **Note:** This is a UI clone made for learning and practice. The original design belongs to Coderthemes. It is frontend only: there is no backend or database, and all data shown is sample data.
-
+**Original design:** [Dhonu Admin Template by Coderthemes](https://themes.coderthemes.com/dhonu/layouts/index-modern.html)
+> 
 ## Features
 
 - One main layout (sidebar, navbar, footer) with pages loaded into the center content area without a full reload
