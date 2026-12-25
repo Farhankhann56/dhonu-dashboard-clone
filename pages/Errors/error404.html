@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Page Not Found - Dhonu</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        line-height: 1.4;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 24px;
+      }
+
+      .logo-placeholder img {
+        width: 114px;
+        height: 24px;
+        border-radius: 4px;
+      }
+
+      .error-card {
+        width: 416px;
+        min-height: 391px;
+        border-radius: 12px;
+        padding: 32px;
+        text-align: center;
+        position: relative;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .error-code img {
+        width: 392px;
+        height: 392px;
+        margin-bottom: 8px;
+      }
+
+      .error-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #333;
+        margin: 0;
+        text-transform: uppercase;
+      }
+
+      .error-subtitle {
+        font-size: 0.95rem;
+        color: #6c757d;
+        margin: 0;
+        line-height: 1.5;
+        max-width: 300px;
+      }
+
+      .home-btn {
+        width: 94px;
+        height: 36px;
+        padding: 6px 12px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 25px;
+        font-size: 1rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        margin: 0 auto;
+        display: block;
+      }
+       .home-btn a{
+        color: inherit;
+        text-decoration: none;
+       }
+      .home-btn:hover {
+        background-color: #0056b3;
+      }
+
+      .error-footer {
+        position: static;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        font-size: 0.8rem;
+        color: #6c757d;
+        margin: 24px 0 0 0;
+        width: 100%;
+        text-align: center;
+      }
+
+      .error-footer p {
+        margin: 0;
+        font-weight: 500;
+      }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 480px) {
+        body {
+          gap: 16px;
+          padding: 20px;
+          box-sizing: border-box;
+          min-height: 100dvh;
+        }
+
+        .error-card {
+          width: 100%;
+          min-height: auto;
+          padding: 24px;
+          gap: 8px;
+        }
+
+        .error-code img {
+          width: 280px;
+          height: 280px;
+        }
+
+        .error-title {
+          font-size: 1.3rem;
+        }
+
+        .error-subtitle {
+          font-size: 0.9rem;
+        }
+
+        .error-footer {
+          position: static;
+          text-align: center;
+          margin-top: 20px;
+        }
+
+        .error-footer p {
+          text-align: center;
+          position: static;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Logo at top -->
+    <div class="logo-placeholder">
+      <img src="../../images/logo-black.png" alt="Dhonu Logo" />
+    </div>
+
+    <!-- Error card -->
+    <div class="error-card">
+      <div class="error-code">
+        <img src="../../images/404.svg" alt="404 Error Illustration" />
+      </div>
+      <h2 class="error-title">Page Not Found</h2>
+      <p class="error-subtitle">The page you're looking for doesn't exist or has been moved.</p>
+      
+      <button class="home-btn"><a href="../Dashboard.html">Go Home</a></button>
+    </div>
+
+    <!-- Footer -->
+    <div class="error-footer">
+      <p>&copy; 2025 Dhonu — by Coderthemes</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inbox - Dhonu</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Inbox specific CSS -->
+  <link rel="stylesheet" href="../styles/inbox.css">
+</head>
+<body>
+
+ <input type="checkbox" id="mobile-menu-checkbox" class="mobile-menu-checkbox">
+<label for="mobile-menu-checkbox" class="mobile-menu-toggle">
+  <i class="fa-solid fa-bars"></i>
+</label>
+
+<div class="sidebar-overlay"></div>
+
+
+  <div class="inbox-wrapper">
+<div class="inbox-card">
+
+  <!-- Sidebar -->
+  <aside class="sidebar-inbox">
+    <button class="compose-btn">Compose</button>
+    <div class="sidebar-scroll">
+      <ul class="folders">
+        <li class="active"><i class="fas fa-inbox"></i> Inbox <span>21</span></li>
+        <li><i class="fas fa-paper-plane"></i> Sent</li>
+        <li><i class="fas fa-star"></i> Starred</li>
+        <li><i class="fas fa-clock"></i> Scheduled</li>
+        <li><i class="fas fa-file-alt"></i> Drafts <span>9</span></li>
+        <li><i class="fas fa-exclamation-circle"></i> Important</li>
+        <li><i class="fas fa-ban"></i> Spam</li>
+        <li><i class="fas fa-trash"></i> Trash</li>
+      </ul>
+
+      <ul class="labels">Labels
+        <li><i class="fa-regular fa-circle"></i>Business</li>
+        <li><i class="fa-regular fa-circle"></i>Personal</li>
+        <li><i class="fa-regular fa-circle"></i>Friends</li>
+        <li><i class="fa-regular fa-circle"></i>Family</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Main Inbox -->
+  <main class="email-main">
+    
+    <!-- Header -->
+    <div class="email-header">
+      <div class="actions">
+        <input type="checkbox">
+        <button title="Delete"><i class="fas fa-trash"></i></button>
+        <button title="Mark as Read"><i class="fas fa-envelope-open"></i></button>
+        <button title="Tag"><i class="fas fa-tag"></i></button>
+        <button title="Archive"><i class="fas fa-archive"></i></button>
+        <button title="Move"><i class="fas fa-folder"></i></button>
+        <button title="Forward"><i class="fas fa-share"></i></button>
+        <button title="Snooze"><i class="fas fa-clock"></i></button>
+        <button title="Important"><i class="fas fa-star"></i></button>
+      </div>
+      <div class="search-wrapper">
+  <i class="fa fa-search"></i>
+  <input type="text" placeholder="Search mail..." class="search-bar">
+</div>
+
+    </div>
+
+    <!-- Mail List -->
+    <div class="mail-list">
+
+      <!-- Email 1 (with image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star starred"></i>
+        <img src="../images/user-5.jpg" alt="Amanda Reyes" class="avatar">
+        <div class="mail-details">
+          <h4>Amanda Reyes</h4>
+          <p><strong>Design Review & Feedback —</strong> I’ve reviewed the updated UI mockups. Great work overall—just a few...</p>
+        </div>
+        <span class="date">Apr 20, 10:12 AM</span>
+      </div>
+
+      <!-- Email 2 (with fallback letter "G") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <div class="avatar no-image G">G</div>
+        <div class="mail-details">
+          <h4>George Thomas</h4>
+          <p><strong>Request for Meeting —</strong> Are you available for a quick sync-up this week regarding the roadmap?</p>
+        </div>
+        <span class="date">Apr 19, 4:45 PM</span>
+      </div>
+
+      <!-- Email 3 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star starred"></i>
+        <img src="../images/user-5.jpg" alt="Lucas Martin" class="avatar">
+        <div class="mail-details">
+          <h4>Lucas Martin</h4>
+          <p><strong>Q2 Marketing Strategy —</strong> Here's the proposed outline for our Q2 campaign and goals...</p>
+        </div>
+        <span class="date">Apr 19, 11:30 AM</span>
+      </div>
+
+      <!-- Email 4 (fallback "S") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <div class="avatar no-image" style="background: orange;">S</div>
+        <div class="mail-details">
+          <h4>Sophia Lee</h4>
+          <p><strong>Final Invoice Attached —</strong> Attached is the invoice for the April sprint deliverables. Let me know...</p>
+        </div>
+        <span class="date">Apr 18, 6:05 AM</span>
+      </div>
+
+      <!-- Email 5 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <img src="../images/user-5.jpg" alt="Daniel Kim" class="avatar">
+        <div class="mail-details">
+          <h4>Daniel Kim</h4>
+          <p><strong>Team Offsite Agenda —</strong> Here’s a rough outline for the team offsite activities next month...</p>
+        </div>
+        <span class="date">Apr 18, 1:20 PM</span>
+      </div>
+
+      <!-- Email 6 (fallback "C") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star starred"></i>
+        <div class="avatar no-image C">C</div>
+        <div class="mail-details">
+          <h4>Chloe Bennett</h4>
+          <p><strong>Welcome to the Project! —</strong> Excited to have you on board. Let’s have a quick intro call tomorrow...</p>
+        </div>
+        <span class="date">Apr 17, 9:18 AM</span>
+      </div>
+
+      <!-- Email 7 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <img src="../images/user-5.jpg" alt="James Carter" class="avatar">
+        <div class="mail-details">
+          <h4>James Carter</h4>
+          <p><strong>Meeting Follow-up Notes —</strong> Thanks for the insights today. Please find the summary and action points...</p>
+        </div>
+        <span class="date">Apr 17, 2:45 PM</span>
+      </div>
+
+      <!-- Email 8 (fallback "S") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star starred"></i>
+        <div class="avatar no-image" style="background: #007bff;">S</div>
+        <div class="mail-details">
+          <h4>Sophia Allen</h4>
+          <p><strong>Project Files Delivered —</strong> The final batch of designs and documentation has been uploaded to the drive...</p>
+        </div>
+        <span class="date">Apr 16, 11:05 AM</span>
+      </div>
+
+      <!-- Email 9 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <img src="../images/user-5.jpg" alt="Michael Chen" class="avatar">
+        <div class="mail-details">
+          <h4>Michael Chen</h4>
+          <p><strong>Re: Budget Estimate —</strong> The budget looks good overall, but we might need to adjust the Q3 allocations...</p>
+        </div>
+        <span class="date">Apr 15, 6:28 PM</span>
+      </div>
+
+      <!-- Email 10 (fallback "M") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <div class="avatar no-image" style="background: orange;">M</div>
+        <div class="mail-details">
+          <h4>Michael Chen</h4>
+          <p><strong>Re: Budget Estimate —</strong> The budget looks good overall, but we might need to adjust the Q3 allocations...</p>
+        </div>
+        <span class="date">Apr 15, 6:28 PM</span>
+      </div>
+
+      <!-- Email 11 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <img src="../images/user-5.jpg" alt="Michael Chen" class="avatar">
+        <div class="mail-details">
+          <h4>Michael Chen</h4>
+          <p><strong>Re: Budget Estimate —</strong> The budget looks good overall, but we might need to adjust the Q3 allocations...</p>
+        </div>
+        <span class="date">Apr 15, 6:28 PM</span>
+      </div>
+
+      <!-- Email 12 (fallback "J") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <div class="avatar no-image J">J</div>
+        <div class="mail-details">
+          <h4>James Smith</h4>
+          <p><strong>New Project Proposal —</strong> Here’s the draft proposal for the upcoming project. Please review and share feedback...</p>
+        </div>
+        <span class="date">Apr 14, 3:12 PM</span>
+      </div>
+
+      <!-- Email 13 (image) -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <img src="../images/user-5.jpg" alt="Laura Green" class="avatar">
+        <div class="mail-details">
+          <h4>Laura Green</h4>
+          <p><strong>Team Meeting —</strong> Reminder: Team meeting scheduled tomorrow at 10 AM. Join via Zoom link...</p>
+        </div>
+        <span class="date">Apr 13, 11:20 AM</span>
+      </div>
+
+      <!-- Email 14 (fallback "K") -->
+      <div class="mail-item">
+        <input type="checkbox" class="mail-checkbox">
+        <i class="fas fa-star"></i>
+        <div class="avatar no-image K">K</div>
+        <div class="mail-details">
+          <h4>Kevin Brown</h4>
+          <p><strong>Invoice Reminder —</strong> This is a reminder that the invoice for last month is pending. Please check...</p>
+        </div>
+        <span class="date">Apr 12, 9:00 AM</span>
+      </div>
+
+      <div class="loading">Loading...</div>
+
+    </div>
+  </main>
+</div>
+</div>
+ <!-----------------Foooter-------------------->
+      <footer class="footer">
+        © 2025 Dhonu By Coderthemes
+      </footer>
+<script src="../scripts/inbox.js"></script>
+</body>
+</html>

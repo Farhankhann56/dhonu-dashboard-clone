@@ -1,0 +1,539 @@
+.teamboard-container body {
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  margin: 0;
+  padding: 30px;
+}
+
+.teamboard-container {
+  width: 1200px;   /* ← Only this changed for 3 cards per row */
+  margin: auto;
+}
+
+/* HEADER */
+.teamboard-container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.teamboard-container .header h2 {
+  margin: 0;
+}
+
+.teamboard-container .header p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+.teamboard-container .add-team-btn {
+  background: #1ec88a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 125px;
+}
+
+/* GRID */
+.teamboard-container .team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: flex-start;
+}
+
+/* TEAM CARD */
+.teamboard-container .team-card {
+  width: 342px;
+  height: 520px;
+  background: white;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.teamboard-container .team-title {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px dotted #aaa7a7;
+  gap: 8px;
+}
+
+.teamboard-container .team-title h3 {
+  position: relative; 
+  padding-left: 10px; 
+  font-size: 17px;
+  font-weight: 550;
+}
+
+.teamboard-container .team-title h3::before {
+  content: "";
+  position: absolute;
+  left: -20px;  
+  top: 50%;     
+  transform: translateY(-50%); 
+  width: 3px;     
+  height: 20px;  
+  background: linear-gradient(180deg, orange, blue, red);
+  transform: translateY(-50%);
+  border-radius: 1px; 
+}
+
+.teamboard-container .menu-icon {
+  color: #777;
+  cursor: pointer;
+}
+
+.teamboard-container .team-color {
+  width: 5px;
+  height: 22px;
+  border-radius: 3px;
+}
+
+.teamboard-container.green { background: #14c242; }
+.teamboard-container .blue { background: #0d6efd; }
+.teamboard-container .orange { background: #fa9b2a; }
+
+.teamboard-container .tag-new {
+  background: #007aff;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-weight: 400;
+  font-size: 11px;
+  margin-right: 50px;
+}
+
+.teamboard-container .members-count {
+  color: #777;
+  margin: 10px 0 5px;
+}
+
+/* AVATARS */
+.teamboard-container .avatars img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: -8px;
+  border: 2px solid white;
+}
+
+.teamboard-container .description {
+  color: #918d8d;
+  font-size: 14px;
+}
+
+/* STATS */
+.teamboard-container .stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.teamboard-container .stat-item {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+
+.teamboard-container .stat-item i {
+  display: block;
+  margin-bottom: 3px;
+  color: #007aff;
+}
+
+.teamboard-container.stat-item span {
+  color: #333;
+  font-weight: bold;
+}
+.teamboard-container.status-text{
+    color: #777;
+}
+
+/* PROGRESS BAR */
+.teamboard-container .progress-bar {
+  height: 10px;
+  background: #e4e9f2;
+  border-radius: 10px;
+  margin: 4px 0 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.teamboard-container .progress {
+  height: 10px;          /* FIXED height instead of 100% */
+  background: #2f80ed;
+  border-radius: 10px;
+  width: 0;
+  transition: width 0.5s ease;
+}
+
+
+/* widths */
+.teamboard-container .progress-65 { width: 65%; }
+.teamboard-container .progress-78 { width: 78%; }
+.teamboard-container .progress-53 { width: 53%; }
+.teamboard-container .progress-73 { width: 73%; }
+.teamboard-container .progress-56 { width: 56%; }
+
+
+
+
+
+/* FOOTER */
+.teamboard-container .updated {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: -19px;
+
+}
+
+.teamboard-container .details-btn {
+  background: #2f80ed;
+  color: white;
+  padding: 10px;
+  line-height: normal;
+  width: 63px;
+  height: 36px;
+  border: none;
+  border-radius: 30px;
+  align-self: flex-end;
+  cursor: pointer;
+}
+
+/****************Mobile View***************/
+@media (max-width: 1024px) {
+ .teamboard-container {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .teamboard-container .team-grid {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .teamboard-container .team-card {
+    width: calc(50% - 10px);
+    height: auto;
+    min-height: 480px;
+  }
+
+  .teamboard-container .team-title h3 {
+    font-size: 16px;
+  }
+
+  .teamboard-container .tag.new {
+    margin-right: 20px;
+    font-size: 10px;
+  }
+
+  .teamboard-container .members-count {
+    font-size: 13px;
+  }
+
+  .teamboard-container .avatars img {
+    width: 28px;
+    height: 28px;
+    margin-right: -6px;
+  }
+
+  .teamboard-container .description {
+    font-size: 13px;
+  }
+
+  .teamboard-container .stats {
+    gap: 10px;
+  }
+
+  .teamboard-container .stat-item {
+    font-size: 12px;
+  }
+
+  .teamboard-container .stat-item span {
+    font-size: 14px;
+  }
+
+  .teamboard-container .progress-bar {
+    height: 8px;
+  }
+
+  .teamboard-container .progress {
+    height: 8px;
+  }
+
+  .teamboard-container .updated {
+    font-size: 12px;
+  }
+
+  .teamboard-container .details-btn {
+    padding: 7px 10px;
+    width: 55px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .teamboard-container body {
+    padding: 20px 10px;
+  }
+
+  .teamboard-container {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .teamboard-container .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .teamboard-container .header h2 {
+    font-size: 24px;
+  }
+
+  .teamboard-container .header p {
+    font-size: 14px;
+  }
+
+  .teamboard-container .add-team-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+    align-self: flex-start;
+  }
+
+  .teamboard-container .team-grid {
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .teamboard-container .team-card {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    min-height: 450px;
+    padding: 15px;
+  }
+
+  .teamboard-container .team-title {
+    gap: 6px;
+  }
+
+  .teamboard-container .team-title h3 {
+    font-size: 15px;
+    padding-left: 8px;
+  }
+
+  .teamboard-container .team-title h3::before {
+    left: -16px;
+    height: 18px;
+    width: 2px;
+  }
+
+  .teamboard-container .menu-icon {
+    font-size: 16px;
+  }
+
+  .teamboard-container .team-color {
+    width: 4px;
+    height: 20px;
+  }
+
+  .teamboard-container .tag.new {
+    margin-right: 10px;
+    padding: 3px 6px;
+    font-size: 10px;
+  }
+
+  .teamboard-container .members-count {
+    font-size: 12px;
+    margin: 8px 0 4px;
+  }
+
+  .teamboard-container .avatars {
+    margin: 5px 0;
+  }
+
+  .teamboard-container .avatars img {
+    width: 26px;
+    height: 26px;
+    margin-right: -5px;
+    border-width: 1px;
+  }
+
+  .teamboard-container .description {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .teamboard-container .stats {
+    margin: 12px 0;
+    gap: 5px;
+  }
+
+  .teamboard-container .stat-item {
+    font-size: 11px;
+    flex: 1;
+  }
+
+  .teamboard-container .stat-item i {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .teamboard-container .stat-item span {
+    font-size: 13px;
+  }
+
+  .teamboard-container .progress-bar {
+    height: 6px;
+    margin: 3px 0 8px;
+  }
+
+  .teamboard-container .progress {
+    height: 6px;
+  }
+
+  .teamboard-container .updated {
+    font-size: 11px;
+    margin-bottom: -15px;
+  }
+
+  .teamboard-container .details-btn {
+    padding: 6px 8px;
+    width: 50px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .teamboard-container body {
+    padding: 15px 5px;
+  }
+
+  .teamboard-container {
+    padding: 0 5px;
+  }
+  
+  .teamboard-container .header{
+    margin-left: 19px;
+  }
+  .teamboard-container .header h2 {
+    font-size: 22px;
+  
+  }
+
+  .teamboard-container .header p {
+    font-size: 13px;
+
+  }
+
+  .teamboard-container .add-team-btn {
+    padding: 7px 14px;
+    font-size: 12px;
+  }
+
+  .teamboard-container .team-card {
+    padding: 12px;
+    min-height: 420px;
+  }
+
+  .teamboard-container .team-title h3 {
+    font-size: 14px;
+    padding-left: 6px;
+  }
+
+  .teamboard-container .team-title h3::before {
+    left: -12px;
+    height: 16px;
+    width: 2px;
+  }
+
+  .teamboard-container .tag.new {
+    padding: 2px 5px;
+    font-size: 9px;
+  }
+
+  .teamboard-container .members-count {
+    font-size: 11px;
+  }
+
+  .teamboard-container .avatars img {
+    width: 24px;
+    height: 24px;
+    margin-right: -4px;
+  }
+
+  .teamboard-container .description {
+    font-size: 11px;
+  }
+
+  .teamboard-container .stats {
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+  }
+
+  .teamboard-container .stat-item {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .teamboard-container .stat-item i {
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+
+  .teamboard-container .stat-item span {
+    font-size: 12px;
+  }
+
+  .teamboard-container .progress-bar {
+    height: 5px;
+  }
+
+  .teamboard-container .progress {
+    height: 5px;
+  }
+
+  .teamboard-container .updated {
+    font-size: 10px;
+  }
+
+  .teamboard-container .details-btn {
+    padding: 5px 6px;
+    width: 45px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 320px) {
+  .teamboard-container .team-card {
+    padding: 10px;
+    min-height: 400px;
+  }
+
+  .teamboard-container .team-title h3 {
+    font-size: 13px;
+  }
+
+  .teamboard-container .description {
+    font-size: 10px;
+  }
+
+  .teamboard-container .stat-item span {
+    font-size: 11px;
+  }
+}

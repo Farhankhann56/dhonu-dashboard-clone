@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compose - Dhonu</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../styles/inbox.css">
+
+</head>
+<body>
+  <!-- Mobile Menu Toggle -->
+   <input type="checkbox" id="mobile-menu-checkbox" class="mobile-menu-checkbox">
+<label for="mobile-menu-checkbox" class="mobile-menu-toggle">
+  <i class="fa-solid fa-bars"></i>
+</label>
+
+<div class="sidebar-overlay"></div>
+
+    <div class="inbox-wrapper">
+<div class="inbox-card">
+
+  <!-- Sidebar (same as inbox and details) -->
+  <aside class="sidebar-inbox">
+    <button class="compose-btn">compose</button>
+    <div class="sidebar-scroll">
+      <ul class="folders">
+        <li class="active"><i class="fas fa-inbox"></i> Inbox <span>21</span></li>
+        <li><i class="fas fa-paper-plane"></i> Sent</li>
+        <li><i class="fas fa-star"></i> Starred</li>
+        <li><i class="fas fa-clock"></i> Scheduled</li>
+        <li><i class="fas fa-file-alt"></i> Drafts <span>9</span></li>
+        <li><i class="fas fa-exclamation-circle"></i> Important</li>
+        <li><i class="fas fa-ban"></i> Spam</li>
+        <li><i class="fas fa-trash"></i> Trash</li>
+      </ul>
+      <ul class="labels"> Labels
+        <li><i class="fa-regular fa-circle"></i>Business</li>
+        <li><i class="fa-regular fa-circle"></i>Personal</li>
+        <li><i class="fa-regular fa-circle"></i>Friends</li>
+        <li><i class="fa-regular fa-circle"></i>Family</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="email-main">
+    
+    <!-- Compose Header (No Search, Simple Title - Left Aligned) -->
+    <div class="compose-header-main">
+      <h2>Compose Message</h2>
+    </div>
+
+    <!-- Compose Form -->
+    <div class="compose-form">
+
+      <!-- To Row -->
+      <div class="compose-row">
+        <label>To:</label>
+        <input type="email" placeholder="Enter emails..." class="compose-input">
+        <button class="cc-btn">Cc</button>
+        <button class="bcc-btn">Bcc</button>
+      </div>
+
+      <!-- Subject Row -->
+      <div class="compose-row">
+        <label>Subject:</label>
+        <input type="text" placeholder="Subject" class="compose-input full-width">
+      </div>
+
+      <!-- Body Editor -->
+      <div class="compose-body">
+        <div class="editor-toolbar">
+          <button title="Bold"><i class="fas fa-bold"></i></button>
+          <button title="Italic"><i class="fas fa-italic"></i></button>
+          <button title="Underline"><i class="fas fa-underline"></i></button>
+          <button title="Strikethrough"><i class="fas fa-strikethrough"></i></button>
+          <button title="List"><i class="fas fa-list-ul"></i></button>
+          <button title="Indent"><i class="fas fa-indent"></i></button>
+          <button title="Outdent"><i class="fas fa-outdent"></i></button>
+          <select class="priority-select">
+            <option>Normal</option>
+            <option>Low</option>
+            <option>High</option>
+          </select>
+        </div>
+        <textarea class="compose-textarea" placeholder="Compose your message here...">Hi James,
+
+I hope you're doing well. The updates on our project have been reviewed and finalized. Please find the summary below:
+
+- UI components regarding the layout have been reviewed on our project. Please find the summary below:
+- The mobile responsiveness is now optimized and finalized. All breakpoints.
+- We're awaiting final client feedback before deployment.
+
+Let me know if you need anything else or if there's anything you'd like to adjust.
+
+Best regards,
+Damian</textarea>
+      </div>
+
+      <!-- Send Footer -->
+      <div class="compose-footer">
+        <div class="send-section">
+          <button class="send-btn"><i class="fas fa-paper-plane"></i> Send</button>
+          <button class="dropdown-arrow"><i class="fas fa-chevron-down"></i></button>
+        </div>
+        <div class="footer-icons">
+          <i class="fas fa-cog" title="Settings"></i>
+          <i class="fas fa-trash" title="Delete"></i>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+</div>
+</div>
+ <!-----------------Foooter-------------------->
+      <footer class="footer">
+        © 2025 Dhonu By Coderthemes
+      </footer>
+
+<script src="../scripts/inbox.js"></script>
+</body>
+</html>

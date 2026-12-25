@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/singleinvocie.css">
+</head>
+<body>
+    <div class="invoice-wrapper">
+
+        <div class="invoice-container">
+
+            <!-- Header -->
+            <div class="header">
+                <div class="logo">
+                    <img src="../images/logo-black.png" alt="">
+                </div>
+                <div class="invoice-info">
+                    <div class="status pending">Pending</div>
+                    <h1>Invoice #INS-02001</h1>
+                </div>
+                <div class="qr-code">
+                    <img src="../images/qr.png" class="qr-img">
+                </div>
+            </div>
+
+            <!-- From / To -->
+            <div class="from-to-section">
+                <div class="from">
+                    <h3>FROM</h3>
+                    <p class="name">Alina Thompson</p>
+                    <p>88 Crescent Ave</p>
+                    <p>Boston, MA 02115</p>
+                    <p>Phone: 617-452-0099</p>
+                </div>
+                <div class="to">
+                    <h3>TO</h3>
+                    <p class="name">Daniel Moore</p>
+                    <p>790 Westwood Blvd</p>
+                    <p>Los Angeles, CA 90024</p>
+                    <p>Phone: 310-555-1022</p>
+                </div>
+            </div>
+
+            <!-- Dates -->
+            <div class="dates-section">
+                <div class="date-item">
+                    <h4>INVOICE DATE</h4>
+                    <p>20 Apr 2025</p>
+                </div>
+                <div class="date-item">
+                    <h4>DUE DATE</h4>
+                    <p>05 May 2025</p>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-section">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>PRODUCT DETAILS</th>
+                            <th>QTY</th>
+                            <th>UNIT PRICE</th>
+                            <th>TOTAL</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>01</td>
+                            <td>Figma Design System (Desktop & Mobile UI Kit)</td>
+                            <td>1</td>
+                            <td>$350.00</td>
+                            <td>$350.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>02</td>
+                            <td>Node.js API Development</td>
+                            <td>12</td>
+                            <td>$50.00</td>
+                            <td>$600.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>03</td>
+                            <td>Bootstrap UI Setup</td>
+                            <td>1</td>
+                            <td>$220.00</td>
+                            <td>$220.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>04</td>
+                            <td>Firebase Setup</td>
+                            <td>1</td>
+                            <td>$100.00</td>
+                            <td>$100.00</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Summary -->
+            <div class="summary-right">
+                <p>Subtotal: <span>$1,270.00</span></p>
+                <p>Shipping: <span>Free</span></p>
+                <p>Discount (5%): <span>- $63.50</span></p>
+                <p>Tax (7%): <span>$84.42</span></p>
+            </div>
+
+            <!-- Total row -->
+            <div class="grand-total">
+                <p><strong>Total:</strong> <span>$1,290.92</span></p>
+            </div>
+
+            <!-- Signature Section -->
+            <div class="signature-section">
+                <p class="thanks-text">Thank you for your business!</p>
+
+                <div class="sign-box">
+                    <img src="../images/sign.png" alt="Signature" class="sign-img">
+                    <p>Authorized Signature</p>
+                </div>
+            </div>
+
+            <!-- Note -->
+            <div class="note-box">
+                <p>Note: Please make payment within 10 days. For any billing inquiries, contact billing@alinadesignco.com.</p>
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="action-buttons-wrapper">
+            <button class="edit-btn"><i class="fas fa-edit"></i> Edit</button>
+            <button class="print-btn"><i class="fas fa-print"></i> Print</button>
+            <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+            <button class="send-btn"><i class="fas fa-paper-plane"></i> Send</button>
+        </div>
+
+    </div>
+</body>
+</html>

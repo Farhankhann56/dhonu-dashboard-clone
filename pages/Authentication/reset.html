@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forgot Password - Dhonu</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        line-height: 1.4;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 24px;
+      }
+
+      .logo-placeholder img {
+        width: 114px;
+        height: 24px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+
+      .welcome-section {
+        text-align: center;
+        max-width: 416px;
+      }
+
+      .welcome-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin: 0 0 8px 0;
+      }
+
+      .welcome-subtitle {
+        font-size: 0.91rem;
+        color: #93a0aa;
+        margin: 0;
+      }
+
+      .forgot-card {
+        width: 416px;
+        height: 291px;
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        padding: 32px;
+        text-align: center;
+        position: relative;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+        text-align: left;
+      }
+
+      .form-label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #333;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+      }
+
+      .required-star {
+        color: #dc3545;
+        margin-left: 4px;
+      }
+
+      .form-input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid #ced4da;
+        border-radius: 8px;
+        font-size: 1rem;
+        box-sizing: border-box;
+        background-color: #fff;
+      }
+
+      .form-input:focus {
+        outline: none;
+        border-color: #80bdff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+      }
+
+      .checkbox-group {
+        margin: 20px 0 24px 0;
+        text-align: left;
+      }
+
+      .checkbox-container {
+        display: flex;
+        align-items: center;
+      }
+
+      .checkbox-input {
+        margin-right: 8px;
+        width: 16px;
+        height: 16px;
+      }
+
+      .terms-text {
+        font-size: 0.9rem;
+        color: #6c757d;
+        margin: 0;
+      }
+
+      .terms-link {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .terms-link:hover {
+        text-decoration: underline;
+      }
+
+      .request-btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      .request-btn:hover {
+        background-color: #0056b3;
+      }
+
+      .return-link-section {
+        font-size: 0.9rem;
+        color: #6c757d;
+        margin: 16px 0 0 0;
+      }
+
+      .return-link {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .return-link:hover {
+        text-decoration: underline;
+      }
+
+      .forgot-footer {
+        position: static;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        font-size: 0.8rem;
+        color: #6c757d;
+        margin: 24px 0 0 0;
+        width: 100%;
+        text-align: center;
+        
+      }
+
+      .forgot-footer p {
+        margin: 0;
+        font-weight: 500;
+      }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 480px) {
+        body {
+          gap: 16px;
+          padding: 20px;
+          box-sizing: border-box;
+          min-height: 100dvh;
+        }
+
+        .welcome-section {
+          max-width: 100%;
+        }
+
+        .welcome-title {
+          font-size: 1.5rem;
+        }
+
+        .welcome-subtitle {
+          font-size: 0.9rem;
+        }
+
+        .forgot-card {
+          width: 100%;
+          height: auto;
+          padding: 24px;
+        }
+
+        .checkbox-group {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 8px;
+        }
+
+        .forgot-footer {
+          position: static;
+          text-align: center;
+          margin-top: 20px; 
+          padding-top: 8px;
+        }
+
+        .forgot-footer p {
+          text-align: center;
+          position: static; 
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Logo at top -->
+    <div class="logo-placeholder">
+      <img src="../../images/logo-black.png" alt="Dhonu Logo" />
+    </div>
+
+    <!-- Welcome section outside card -->
+    <div class="welcome-section">
+      <h1 class="welcome-title">Forgot Password?</h1>
+      <p class="welcome-subtitle">
+        Enter your email address and we'll send you a link<br>to reset your password.
+      </p>
+    </div>
+
+    <!-- Forgot password form card -->
+    <div class="forgot-card">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Email address <span class="required-star">*</span></label>
+          <input
+            type="email"
+            class="form-input"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+
+        <div class="checkbox-group">
+          <div class="checkbox-container">
+            <input type="checkbox" id="terms" class="checkbox-input" required />
+            <label for="terms" class="terms-text">Agree the Terms & Policy</label>
+          </div>
+        </div>
+
+        <button type="submit" class="request-btn">Send Request</button>
+      </form>
+
+      <p class="return-link-section">
+        <a href="./Signin.html" class="return-link">Return to Sign in</a>
+      </p>
+    </div>
+
+    <!-- Footer outside card, at bottom with gap -->
+    <div class="forgot-footer">
+      <p>&copy; 2025 Dhonu — by Coderthemes</p>
+    </div>
+  </body>
+</html>

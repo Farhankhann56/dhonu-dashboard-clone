@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="../styles/chat.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- CHAT WRAPPER CENTERED -->
+<div class="chat-wrapper">
+
+  <!-- LEFT SIDEBAR -->
+  <div class="chat-sidebar">
+
+      <!-- SEARCH -->
+     <div class="chat-search">
+  <div class="search-wrapper">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    <input type="text" placeholder="Search here...">
+  </div>
+  <button><i class="fa-solid fa-pencil"></i></button>
+</div>
+
+
+      <!-- USER LIST -->
+      <div class="chat-list">
+
+          <!-- 1 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=4" />
+              <div>
+                  <h4>Ava Thompson</h4>
+                  <p>I'll send the invoice by evening...</p>
+              </div>
+              <span class="chat-noti">2</span>
+          </div>
+
+          <!-- 2 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=5" />
+              <div>
+                  <h4>Noah Smith</h4>
+                  <p>Check the shared doc, added feedback.</p>
+              </div>
+              <span class="chat-time">5 Min</span>
+          </div>
+
+          <!-- 3 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=7" />
+              <div>
+                  <h4>Liam Johnson</h4>
+                  <p>Please approve the design...</p>
+              </div>
+              <span class="chat-time">3:45 PM</span>
+          </div>
+
+          <!-- 4 -->
+          <div class="chat-user">
+              <div class="no-img">EW</div>
+              <div>
+                  <h4>Emma Wilson</h4>
+                  <p>All tasks completed. Deploy?</p>
+              </div>
+              <span class="chat-time">2 hr</span>
+          </div>
+
+          <!-- 5 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=8" />
+              <div>
+                  <h4>Olivia Martinez</h4>
+                  <p>Meeting rescheduled to Friday.</p>
+              </div>
+              <span class="chat-time">4 hr</span>
+          </div>
+
+          <!-- 6 -->
+          <div class="chat-user">
+              <div class="no-img">WD</div>
+              <div>
+                  <h4>William Davis</h4>
+                  <p>Bug fix in progress...</p>
+              </div>
+              <span class="chat-noti">3</span>
+          </div>
+
+          <!-- 7 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=10" />
+              <div>
+                  <h4>Sophia Moore</h4>
+                  <p>Final draft is ready.</p>
+              </div>
+              <span class="chat-time">Yesterday</span>
+          </div>
+
+          <!-- 8 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=11" />
+              <div>
+                  <h4>Jackson Lee</h4>
+                  <p>Uploaded assets. Review...</p>
+              </div>
+              <span class="chat-time">12 Jun</span>
+          </div>
+
+          <!-- 9 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=12" />
+              <div>
+                  <h4>Chloe Anderson</h4>
+                  <p>Need your approval...</p>
+              </div>
+              <span class="chat-time">10 Jun</span>
+          </div>
+
+          <!-- 10 -->
+          <div class="chat-user">
+              <div class="no-img">LW</div>
+              <div>
+                  <h4>Lucas Wright</h4>
+                  <p>Client call moved to tomorrow.</p>
+              </div>
+              <span class="chat-time">9 May</span>
+          </div>
+
+          <!-- 11 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=14" />
+              <div>
+                  <h4>Mia Scott</h4>
+                  <p>Everything looks good...</p>
+              </div>
+              <span class="chat-time">13 Apr</span>
+          </div>
+
+          <!-- 12 -->
+          <div class="chat-user">
+              <img src="https://i.pravatar.cc/45?img=6" />
+              <div>
+                  <h4>James Parker</h4>
+                  <p>Let’s meet tomorrow.</p>
+              </div>
+              <span class="chat-time">3 Apr</span>
+          </div>
+
+      </div>
+  </div>
+
+  <!-- MAIN CHAT AREA -->
+  <div class="chat-main">
+
+      <!-- HEADER -->
+      <div class="chat-header">
+   <!-- Hamburger Button - Visible on mobile -->
+   <button class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+    
+    <div class="chat-user-info">
+        <img src="https://i.pravatar.cc/45?img=20" alt="">
+        <div>
+            <h3>Ava Thompson</h3>
+            <span class="active-status"><span class="dot"></span> Active</span>
+        </div>
+    </div>
+
+    <div class="chat-header-buttons">
+        <button><i class="fa-solid fa-video"></i></button>
+        <button><i class="fa-solid fa-phone"></i></button>
+        <button><i class="fa-solid fa-ellipsis-vertical"></i></button>
+    </div>
+</div>
+<!-- Add Overlay after chat-wrapper in body -->
+<div class="sidebar-overlay"></div>
+
+      <!-- CHAT BODY -->
+      <div class="chat-body">
+
+          <div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Can you check the new file I uploaded?</div>
+</div>
+<p class="msg-time">09:05 am</p>
+
+<div class="msg msg-right">
+    <div class="msg-text blue">Yes, reviewing it now.</div>
+    <img src="https://i.pravatar.cc/45?img=23">
+</div>
+<p class="msg-time right">09:06 am</p>
+
+<div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Cool! Let me know if any changes needed.</div>
+</div>
+<p class="msg-time">09:10 am</p>
+
+<div class="msg msg-right">
+    <div class="msg-text blue">Sure, will update you in 10 minutes.</div>
+    <img src="https://i.pravatar.cc/45?img=23">
+</div>
+<p class="msg-time right">09:12 am</p>
+
+<div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Thanks 😊</div>
+</div>
+<p class="msg-time">09:14 am</p>
+
+<div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Can you check the new file I uploaded?</div>
+</div>
+<p class="msg-time">09:05 am</p>
+
+<div class="msg msg-right">
+    <div class="msg-text blue">Yes, reviewing it now.</div>
+    <img src="https://i.pravatar.cc/45?img=23">
+</div>
+<p class="msg-time right">09:06 am</p>
+
+<div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Cool! Let me know if any changes needed.</div>
+</div>
+<p class="msg-time">09:10 am</p>
+
+<div class="msg msg-right">
+    <div class="msg-text blue">Sure, will update you in 10 minutes.</div>
+    <img src="https://i.pravatar.cc/45?img=23">
+</div>
+<p class="msg-time right">09:12 am</p>
+
+<div class="msg msg-left">
+    <img src="https://i.pravatar.cc/45?img=20">
+    <div class="msg-text yellow">Thanks 😊</div>
+</div>
+<p class="msg-time">09:14 am</p>
+
+
+      <!-- INPUT -->
+      <div class="chat-input-container">
+          <input type="text" placeholder="Enter message...">
+          <button class="send-btn">Send <i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+
+  </div>
+</div>
+ 
+<script src="../scripts/chat.js"></script>
+</body>
+</html>

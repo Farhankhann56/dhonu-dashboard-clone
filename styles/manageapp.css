@@ -1,0 +1,477 @@
+.page-container * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.page-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.page-container .header {
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.page-container .header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a202c;
+  margin-bottom: 8px;
+}
+
+.page-container .header p {
+  font-size: 14px;
+  color: #718096;
+  margin-bottom: 0;
+}
+
+.page-container .cards-container {
+  display: flex;
+  gap: 24px;
+  justify-content: flex-start;
+  margin-bottom: 48px;
+}
+
+.page-container .app-card {
+  width: 416px;
+  height: 317px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.page-container .card-top {
+  display: flex; 
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page-container .app-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 4px;
+  background-color: aqua;
+}
+
+.page-container .toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.page-container .toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.page-container .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #cbd5e0;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.page-container .slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+.page-container input:checked + .slider {
+  background-color: #48bb78;
+}
+
+.page-container input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.page-container .app-card h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.page-container .description {
+  font-size: 13px;
+  color: #718096;
+  margin-bottom: 16px;
+  flex: 1;
+  overflow: hidden;
+  max-height: 54px;
+}
+
+.page-container .status-row {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.page-container .status-badge {
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.page-container .status-badge.free {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.page-container .status-badge.premium {
+  background: #ddf50c;
+  color: #fff;
+}
+
+.page-container .status-badge.connected {
+  background: #2cdd14;
+  color: #fff;
+}
+
+.page-container .last-sync {
+  font-size: 12px;
+  color: #718096;
+  margin-bottom: 16px;
+}
+
+.page-container .button-row {
+  display: flex;
+  gap: 8px;
+}
+
+.page-container .remove-btn,
+.page-container .details-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #ffffff;
+  transition: background-color 0.2s;
+}
+
+.page-container .remove-btn {
+  border-color: #ed8936;
+  color: #ed8936;
+}
+
+.page-container .remove-btn:hover {
+  background: #fed7aa;
+}
+
+.page-container .details-btn {
+  border-color: #4299e1;
+  color: #4299e1;
+}
+
+.page-container .details-btn:hover {
+  background: #bee3f8;
+}
+
+.page-container .explore-section {
+  margin-top: 48px;
+}
+
+.page-container .explore-header {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.page-container .explore-header h2 {
+  font-weight: 500;
+}
+
+.page-container .explore-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: #1a202c;
+  margin-top: 10px;
+  margin-bottom: 8px;
+  overflow: visible;
+  display: inline-flex;
+  position: relative;
+}
+
+.page-container .explore-title::before {
+  content: "";
+  position: absolute;
+  left: -25px;  
+  top: 60%;     
+  transform: translateY(-50%); 
+  width: 3px;     
+  height: 20px;  
+  background: linear-gradient(180deg, orange, blue, red);
+  border-radius: 1px; 
+}
+
+.page-container .explore-header p {
+  font-size: 14px;
+  color: #718096;
+  margin-top: 16px;
+}
+
+.page-container .app-card-explore {
+  width: 416px;
+  height: 289px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.page-container .explore-cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.page-container .button-explore {
+  display: flex;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.page-container .connect-btn {
+  flex: 1;
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #83c538;
+  transition: background-color 0.2s;
+}
+
+.page-container .learn-btn {
+  flex: 1;
+  background-color: #fff;
+  border: 1px solid green;
+  color: green;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.page-container .connect-btn:hover {
+  background: #b9711f;
+}
+
+.page-container .learn-btn:hover {
+  background: #3eeb9a;
+  color: #fff;
+  border-color: #3eeb9a;
+}
+
+.page-container .url-link {
+  margin-bottom: 12px;
+}
+
+.page-container .url-link a {
+  font-size: 12px;
+  color: #4299e1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.page-container .url-link a:hover {
+  text-decoration: underline;
+}
+
+.page-container .app-card.explore .card-top {
+  justify-content: flex-start;
+}
+
+.page-container .app-card.explore .status-row {
+  justify-content: flex-start;
+}
+
+.page-container .pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+  padding: 16px 0;
+}
+
+.page-container .pagination-btn {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #4a5568;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.page-container .pagination-btn:hover {
+  background: #f7fafc;
+  border-color: #cbd5e0;
+  transform: scale(1.05);
+}
+
+.page-container .pagination-btn.active {
+  background: #4299e1;
+  color: #ffffff;
+  border-color: #4299e1;
+}
+
+.page-container .pagination-btn.arrow {
+  font-size: 16px;
+  color: #a0aec0;
+}
+
+.page-container .pagination-btn.arrow:hover {
+  color: #4299e1;
+  background: #ebf8ff;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    max-width: 100%;
+  }
+
+  .page-container .header h1 {
+    font-size: 20px;
+  }
+
+  .page-container .header p {
+    font-size: 13px;
+  }
+
+  .page-container .cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .page-container .app-card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .page-container .card-top {
+    gap: 10px;
+  }
+
+  .page-container .app-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .page-container .status-row {
+    margin-left: 0;
+  }
+
+  .page-container .button-row {
+    flex-direction: column;
+  }
+
+  .page-container .remove-btn,
+  .page-container .details-btn {
+    width: 100%;
+  }
+
+  .page-container .explore-header h2 {
+    font-size: 20px;
+  }
+
+  .page-container .explore-header p {
+    font-size: 13px;
+  }
+
+  .page-container .explore-title {
+    font-size: 20px;
+    padding-left: 25px;
+  }
+
+  .page-container .explore-title::before {
+    left: 0;
+    height: 18px;
+  }
+
+  .page-container .explore-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .page-container .app-card-explore {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .page-container .button-explore {
+    flex-direction: column;
+    margin-top: 20px;
+  }
+
+  .page-container .connect-btn,
+  .page-container .learn-btn {
+    width: 100%;
+  }
+
+  .page-container .url-link a {
+    font-size: 12px;
+  }
+
+  .page-container .status-row {
+    margin-top: 4px;
+  }
+
+  .page-container .pagination {
+    gap: 6px;
+    margin-top: 24px;
+  }
+
+  .page-container .pagination-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+
+  .page-container .pagination-btn.arrow {
+    font-size: 14px;
+  }
+}

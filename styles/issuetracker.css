@@ -1,0 +1,443 @@
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+   
+}
+
+
+  body {
+  background: #f5f6fa;
+  padding:  0;
+  margin: 0;
+  min-height: 100vh;
+  display: block;
+}
+
+/* ================== Issue Tracker Wrapper ================== */
+.issue-tracker-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  padding: 0 16px;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+/* ================== Invoice Page ================== */
+.issue-tracker-wrapper .invoice-page {
+  width: 1321px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  padding: 24px 28px 22px;
+  margin: 0 auto; /* safe centering */
+}
+
+/* ================== Header ================== */
+.issue-tracker-wrapper .invoice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.issue-tracker-wrapper .search-wrapper {
+  position: relative;
+  width: 340px;
+}
+
+.issue-tracker-wrapper .search-wrapper input {
+  width: 100%;
+  padding: 10px 12px 10px 34px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  font-size: 13px;
+  color: #374151;
+  background: #f9fafb;
+}
+
+.issue-tracker-wrapper .search-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+.issue-tracker-wrapper .search-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.issue-tracker-wrapper .add-new-issue {
+  width: 137px;
+  height: 36px;
+  border-radius: 6px;
+  border: none;
+  background: #10b981;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+  transition: box-shadow 0.2s ease;
+}
+
+.issue-tracker-wrapper .add-new-issue:hover {
+  box-shadow: 0 6px 12px rgba(16, 185, 129, 0.4);
+}
+
+/* ================== Table Card ================== */
+.issue-tracker-wrapper .invoice-table-card {
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+.issue-tracker-wrapper .invoice-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+}
+
+.issue-tracker-wrapper .invoice-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.issue-tracker-wrapper .invoice-table-wrapper::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.issue-tracker-wrapper .invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.issue-tracker-wrapper .invoice-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  height: 63px;
+}
+
+/* ================== Badge ================== */
+.issue-tracker-wrapper .badge-cell {
+  width: 80px;
+  vertical-align: middle;
+}
+
+.issue-tracker-wrapper .badge-cell .badge {
+  display: inline-flex !important;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 3px 8px;
+  border-radius: 1px;
+  font-size: 10px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: #ffffff;
+}
+
+.issue-tracker-wrapper .badge-orange {
+  background-color: #f97316;
+}
+.issue-tracker-wrapper .badge-green {
+  background-color: #10b981;
+}
+.issue-tracker-wrapper .badge-blue {
+  background-color: #3b82f6;
+}
+.issue-tracker-wrapper .badge-red {
+  background-color: #ef4444;
+}
+.issue-tracker-wrapper .badge-yellow {
+  background-color: #facc15;
+}
+.issue-tracker-wrapper .badge-pink {
+  background-color: #ec4899;
+}
+.issue-tracker-wrapper .badge-amber {
+  background-color: #f59e0b;
+}
+
+/* ================== Issue & User ================== */
+.issue-tracker-wrapper .issue-cell {
+  color: #2563eb;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.issue-tracker-wrapper .issue-cell .issue-id {
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.issue-tracker-wrapper .issue-cell .issue-title {
+  font-size: 13px;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.issue-tracker-wrapper .user-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.issue-tracker-wrapper .avatar-circle img {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+}
+.issue-tracker-wrapper .user-name {
+  font-weight: 500;
+  color: #111827;
+  font-size: 13px;
+}
+
+.issue-tracker-wrapper .dates-cell {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.2;
+}
+.issue-tracker-wrapper .dates-cell div {
+  margin-bottom: 2px;
+}
+
+.issue-tracker-wrapper .labels-cell .badge {
+  margin-right: 4px;
+  margin-bottom: 1px;
+}
+
+/* ================== Small Buttons ================== */
+.issue-tracker-wrapper .small-buttons-cell {
+  display: flex;
+  gap: 4px;
+}
+.issue-tracker-wrapper .small-buttons-cell .small-btn {
+  padding: 2px 6px;
+  border-radius: 0;
+  font-size: 11px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.issue-tracker-wrapper .small-buttons-cell .small-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ================== Progress ================== */
+.issue-tracker-wrapper .progress-cell {
+  text-align: center;
+  font-size: 11px;
+  margin-right: 10px;
+}
+.issue-tracker-wrapper .progress-cell .progress-bar {
+  width: 50px;
+  height: 3px;
+  background: #e5e7eb;
+  border-radius: 2px;
+  margin-bottom: 2px;
+  overflow: hidden;
+}
+.issue-tracker-wrapper .progress-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.issue-tracker-wrapper .progress-fill.orange {
+  background: #f59e0b;
+}
+.issue-tracker-wrapper .progress-fill.red {
+  background: #ef4444;
+}
+.issue-tracker-wrapper .progress-fill.green {
+  background: #10b981;
+}
+.issue-tracker-wrapper .progress-fill.blue {
+  background: #3b82f6;
+}
+.issue-tracker-wrapper .progress-fill.pink {
+  background: #ec4899;
+}
+.issue-tracker-wrapper .progress-fill.yellow {
+  background: #eab308;
+}
+
+/* ================== Comments / Files / Actions ================== */
+.issue-tracker-wrapper .comments-cell,
+.issue-tracker-wrapper .files-cell {
+  text-align: center;
+  font-size: 13px;
+  color: #4b5563;
+  margin-right: 7px;
+}
+
+.issue-tracker-wrapper .actions-cell {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.issue-tracker-wrapper .icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.issue-tracker-wrapper .icon-btn:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+/* ================== Footer / Pagination ================== */
+.issue-tracker-wrapper .table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  font-family: sans-serif;
+}
+
+.issue-tracker-wrapper .footer-text {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.issue-tracker-wrapper .pagination {
+  display: flex;
+  gap: 4px;
+}
+
+.issue-tracker-wrapper .page-btn {
+  min-width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.issue-tracker-wrapper .page-btn.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.issue-tracker-wrapper .page-btn:hover:not(.active) {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.issue-tracker-wrapper .page-btn i {
+  font-size: 12px;
+}
+
+/* ================== Media Queries ================== */
+@media screen and (max-width: 768px) {
+  .issue-tracker-wrapper .invoice-page {
+    width: 100%;
+    padding: 16px;
+    overflow-x: visible;
+  }
+
+  .issue-tracker-wrapper .invoice-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .issue-tracker-wrapper .add-new-issue {
+    font-size: 12px;
+    font-weight: 400;
+    padding: 10px;
+    width: auto;
+    align-self: flex-start;
+  }
+
+  .issue-tracker-wrapper .search-wrapper {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .issue-tracker-wrapper .invoice-table-wrapper {
+    padding: 0 12px;
+  }
+
+  .issue-tracker-wrapper .invoice-table {
+    min-width: 950px;
+  }
+
+  .issue-tracker-wrapper .invoice-table td,
+  .issue-tracker-wrapper .invoice-table th {
+    font-size: 12px;
+    padding: 10px 14px;
+  }
+
+  .issue-tracker-wrapper .badge-cell .badge {
+    padding: 2px 6px;
+    font-size: 9px;
+  }
+
+  .issue-tracker-wrapper .user-cell {
+    gap: 6px;
+  }
+  .issue-tracker-wrapper .user-name {
+    font-size: 12px;
+  }
+  .issue-tracker-wrapper .issue-cell .issue-title {
+    font-size: 12px;
+  }
+  .issue-tracker-wrapper .dates-cell {
+    font-size: 11px;
+  }
+  .issue-tracker-wrapper .small-buttons-cell .small-btn {
+    font-size: 10px;
+    padding: 2px 4px;
+  }
+  .issue-tracker-wrapper .progress-cell .progress-bar {
+    width: 40px;
+    height: 3px;
+  }
+  .issue-tracker-wrapper .icon-btn {
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
+  }
+
+  .issue-tracker-wrapper .table-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 10px;
+  }
+
+  .issue-tracker-wrapper .pagination {
+    order: 2;
+  }
+}

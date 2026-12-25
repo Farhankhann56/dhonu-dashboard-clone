@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>outlook page</title>
+    <link rel="stylesheet" href="../styles/outlook.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="outlook-wrapper-main">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar-menu" id="sidebar-menu">
+        <div class="sidebar-header">
+            <h2>Messages</h2>
+        </div>
+
+        <div class="message-list">
+
+            <div class="message-item">
+                <h4>Emily Carter</h4>
+                <span class="date">12.04.2025</span>
+                <p>Completed your project milestone...</p>
+                <div class="loc"><i class="fa-solid fa-location-dot"></i> New Haven, CT</div>
+            </div>
+
+            <div class="message-item">
+                <h4>Marcus Lee</h4>
+                <span class="date">10.04.2025</span>
+                <p>Scheduled a team sync for next Monday...</p>
+                <div class="loc"><i class="fa-solid fa-location-dot"></i> San Francisco, CA</div>
+            </div>
+
+            <div class="message-item">
+                <h4>Natalie Brooks</h4>
+                <span class="date">08.04.2025</span>
+                <p>Sent over the feedback for your design...</p>
+                <div class="loc"><i class="fa-solid fa-location-dot"></i> Austin, TX</div>
+            </div>
+
+            <div class="message-item">
+                <h4>Daniel Kim</h4>
+                <span class="date">07.04.2025</span>
+                <p>Submitted the final invoice for Q1...</p>
+                <div class="loc"><i class="fa-solid fa-location-dot"></i> Seattle, WA</div>
+            </div>
+
+        </div>
+    </aside>
+
+    <!-- MOBILE TOP BAR -->
+    <header class="mobile-header">
+        <i class="fa-solid fa-bars" id="hamburger"></i>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="content-header">
+            <div class="meta">
+                <i class="fa-solid fa-circle-info"></i>
+                Friday, 19 April 2025, 9:22 AM
+            </div>
+
+            <h1>Invoice #INV-1043 Due Soon</h1>
+        </div>
+
+        <p>Dear Ms. Patel,</p>
+        <p>This is a gentle reminder that invoice <strong>#INV-1043</strong> for your March 2025 subscription will be due on April 22, 2025.</p>
+
+        <p>Kindly ensure the payment is processed before the due date to avoid disruption of services. You can view and pay the invoice via your account dashboard.</p>
+
+        <p>If you've already made the payment, please disregard this email.</p>
+
+        <p><br><strong>Kind regards,</strong><br>
+        Emily Zhang<br>
+        Finance Team – CloudCore Solutions</p>
+
+        <div class="reply-box">
+            <textarea placeholder="Enter your reply..."></textarea>
+        </div>
+
+        <button class="submit-btn">Submit <i class="fa-solid fa-paper-plane"></i></button>
+
+    </main>
+
+</div>
+
+<script>
+    const sidebar = document.getElementById("sidebar-menu");
+    const hamburger = document.getElementById("hamburger");
+
+    hamburger.addEventListener("click", () => {
+        sidebar.classList.toggle("open");
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!sidebar.contains(e.target) && !hamburger.contains(e.target)) {
+            sidebar.classList.remove("open");
+        }
+    });
+
+</script>
+</body>
+</html>

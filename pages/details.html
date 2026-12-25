@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mail Detail - Dhonu</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../styles/inbox.css">
+</head>
+<body>
+  <!-- Mobile Menu Toggle -->
+ <input type="checkbox" id="mobile-menu-checkbox" class="mobile-menu-checkbox">
+<label for="mobile-menu-checkbox" class="mobile-menu-toggle">
+  <i class="fa-solid fa-bars"></i>
+</label>
+
+<div class="sidebar-overlay"></div>
+
+  <div class="inbox-wrapper">
+<div class="inbox-card"> 
+
+  <!-- Sidebar (same as inbox) -->
+  <aside class="sidebar-inbox">
+    <button class="compose-btn">Compose</button>
+    <div class="sidebar-scroll">
+      <ul class="folders">
+        <li class="active"><i class="fas fa-inbox"></i> Inbox <span>21</span></li>
+        <li><i class="fas fa-paper-plane"></i> Sent</li>
+        <li><i class="fas fa-star"></i> Starred</li>
+        <li><i class="fas fa-clock"></i> Scheduled</li>
+        <li><i class="fas fa-file-alt"></i> Drafts <span>9</span></li>
+        <li><i class="fas fa-exclamation-circle"></i> Important</li>
+        <li><i class="fas fa-ban"></i> Spam</li>
+        <li><i class="fas fa-trash"></i> Trash</li>
+      </ul>
+      <ul class="labels"> Labels 
+        <li><i class="fa-regular fa-circle"></i>Business</li>
+        <li><i class="fa-regular fa-circle"></i>Personal</li>
+        <li><i class="fa-regular fa-circle"></i>Friends</li>
+        <li><i class="fa-regular fa-circle"></i>Family</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="email-main">
+    
+    <!-- Header -->
+    <div class="email-header">
+      <div class="actions">
+        <button><a href="inbox.html" class="back-btn" title="Back"><i class="fas fa-arrow-left"></i></a></button> 
+        <button title="Delete"><i class="fas fa-trash"></i></button>
+        <button title="Mark as Read"><i class="fas fa-envelope-open"></i></button>
+        <button title="Archive"><i class="fas fa-archive"></i></button>
+        <button title="Move"><i class="fas fa-folder"></i></button>
+      </div>
+      <div class="search-wrapper">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search mail..." class="search-bar">
+      </div>
+    </div>
+
+    <div class="mail-detail">
+
+      <!-- Fixed Header -->
+      <div class="mail-header">
+        <h2>Design Review & Feedback</h2>
+      </div>
+
+      <!-- Scrollable Content -->
+      <div class="mail-body-wrapper">
+        
+        <!-- Senders in Single Column (Scrollable) -->
+        <div class="sender-info">
+          <div class="sender">
+            <img src="../images/user-5.jpg" alt="John Maxwell" class="avatar">
+            <div>
+              <p><strong>John Maxwell</strong></p>
+              <p>john.maxwell@uxstudio.com</p>
+            </div>
+            <div class="sender-actions">
+              <i class="fas fa-star" title="Starred"></i>
+              <i class="fas fa-share" title="Forwarded"></i>
+              <i class="fas fa-envelope-open" title="Read"></i>
+            </div>
+            <span>Apr 11, 07:47 AM</span>
+          </div>
+          <div class="sender">
+            <img src="../images/user-3.jpg" alt="Anika Patel" class="avatar">
+            <div>
+              <p><strong>Anika Patel</strong></p>
+              <p>anika@creativemix.net</p>
+            </div>
+            <div class="sender-actions">
+              <i class="fas fa-star" title="Starred"></i>
+              <i class="fas fa-share" title="Forwarded"></i>
+              <i class="fas fa-envelope-open" title="Read"></i>
+            </div>
+            <span>Apr 11, 09:05 AM</span>
+          </div>
+          <div class="sender">
+            <img src="../images/user-6.jpg" alt="Laura Chen" class="avatar">
+            <div>
+              <p><strong>Laura Chen</strong></p>
+              <p>laura.chen@designteam.co</p>
+            </div>
+            <div class="sender-actions">
+              <i class="fas fa-star" title="Starred"></i>
+              <i class="fas fa-share" title="Forwarded"></i>
+              <i class="fas fa-envelope-open" title="Read"></i>
+            </div>
+            <span>Apr 12, 11:42 AM</span>
+          </div>
+        </div>
+
+        <!-- Mail Body (After Senders) -->
+        <div class="mail-body">
+          <p>Hi folks,</p>
+          <p>Thanks for sharing the prototype. The color scheme and layout look clean, but I think we can still refine the mobile responsiveness on the pricing page.</p>
+          <p>Also, the button contrast on the footer needs more WCAG-friendly contrast – it's currently a bit hard to read.</p>
+          <p>I’ve attached some screenshots with markup for clarity.</p>
+          <p>Regards,</p>
+          <p>Laura</p>
+        </div>
+
+        <!-- Attachments -->
+        <h6 class="mail-attachment-head">2 Attachments</h6>
+        <div class="mail-attachments">
+          <div class="attachment">
+            <i class="fas fa-file-pdf"></i>footer-contrast-notes.pdf<i class="fas fa-download download-icon"></i>
+            <span class="size">1.2 MB</span>
+          </div>
+          <div class="attachment">
+            <i class="fas fa-image"></i>responsive-issues.png<i class="fas fa-download download-icon"></i>
+            <span class="size">77,28 KB</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Fixed Footer -->
+      <div class="mail-footer">
+        <button><i class="fas fa-reply"></i> Reply</button>
+        <button><i class="fas fa-share"></i> Forward</button>
+        <button><i class="fas fa-print"></i> Print</button>
+      </div>
+
+    </div>
+    
+  </main>
+
+</div>  <!-- Yeh closing wrapper add kiya -->
+</div>
+  <!-----------------Foooter-------------------->
+      <footer class="footer">
+        © 2025 Dhonu By Coderthemes
+      </footer>
+
+      <script src="../scripts/inbox.js"></script>
+</body>
+</html>

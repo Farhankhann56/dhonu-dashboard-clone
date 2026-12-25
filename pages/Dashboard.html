@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../styles/Dashboard.css" />
+   <link rel="stylesheet" href="../styles/inbox.css">
+   <link rel="stylesheet" href="../styles/Faq.css">
+   <link rel="stylesheet" href="../styles/pricing.css">
+   <link rel="stylesheet" href="../styles/issuetracker.css">
+   <link rel="stylesheet" href="../styles/manageapp.css">
+    <link rel="stylesheet" href="../styles/singleinvocie.css">
+   <link rel="stylesheet" href="../styles/newinvoice.css"> 
+   <link rel="stylesheet" href="../styles/invoice.css">
+   <link rel="stylesheet" href="../styles/chat.css">
+   <link rel="stylesheet" href="../styles/teamboard.css">
+   <link rel="stylesheet" href="../styles/celender.css">
+   <link rel="stylesheet" href="../styles/outlook.css">
+  <link rel="stylesheet" href="../styles/dark.css">
+  <title>Modern Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <button class="sidebar-close" aria-label="Close sidebar">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="logo">
+      <img src="../images/logo (1).png" alt="Dashboard Logo" />
+    </div>
+    <ul>
+      <li class="sidebar-heading">Main</li>
+      <li class="active">
+        <i class="fas fa-tachometer-alt"></i>
+        <span>Dashboard</span>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+           <i class="far fa-envelope"></i>
+            <span>Email</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li onclick="loadPage('inbox.html')">Inbox</li>
+          <li onclick="loadPage('details.html')">Details</li>
+          <li onclick="loadPage('compose.html')">Compose</li>
+        </ul>
+      </li>
+
+      <li>
+        <i class="fas fa-users"></i>
+        <span onclick="loadPage('teamboard.html')">Team Board</span>
+
+      </li>
+      <li>
+        <i class="fas fa-comments"></i>
+        <span onclick="loadPage('chat.html')">Chat</span>
+
+      </li>
+      <li>
+        <i class="fas fa-calendar-alt"></i>
+        <span onclick="loadPage('celender.html')">Calendar</span>
+
+      </li>
+
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-file-invoice"></i>
+            <span>Invoice</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li onclick="loadPage('invoice.html')">Invoices</li>
+          <li onclick="loadPage('singleinvoice.html')">Single Invoice</li>
+          <li onclick="loadPage('newinvoice.html')">New Invoice</li>
+        </ul>
+      </li>
+
+
+
+      <li>
+        <i class="fas fa-envelope-open"></i>
+        <span onclick="loadPage('outlook.html')">Outlook View</span>
+
+      </li>
+      <li>
+        <i class="fas fa-exclamation-circle"></i>
+        <span onclick="loadPage('issuetracker.html')">Issue Tracker</span>
+      </li>
+      <li>
+        <i class="fas fa-cubes"></i>
+        <span onclick="loadPage('manageapp.html')">Manage Apps</span>
+      </li>
+      <!------------sidebar Heading of itme-------------->
+      <li class="sidebar-heading">Custom Pages</li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-file"></i>
+            <span>Pages</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li onclick="loadPage('FAQ.html')">FAQ</li>
+          <li onclick="loadPage('pricing.html')">Pricing</li>
+          <li>Empty Page</li>
+          <li>Timeline</li>
+          <li>Search Results</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-plug"></i>
+            <span>Plugins</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Sortable List</li>
+          <li>i18 Support</li>
+          <li>Sweet ALerts</li>
+          <li>Clipboard</li>
+          <li>Tour</li>
+          <li>Vedio Player</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-user-shield"></i>
+            <span>Authentication</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+         <li><a href="./Authentication/Signin.html">Sign in</a></li>
+          <li><a href="./Authentication/signup.html">Sign up</a></li>
+          <li><a href="./Authentication/reset.html">Reset Password</a></li>
+          <li><a href="./Authentication/2FA.html">Two Factor</a></li>
+          <li><a href="./Authentication/lockscreen.html">Lock Screen</a></li>
+          <li><a href="./Authentication/loginwithpin.html">Login with PIN</a></li>
+          <li><a href="./Authentication/deleted.html">Delete Account</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-exclamation-triangle"></i>
+            <span>Error Pages</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li><a href="./Errors/errro400.html">400 Bad Request</a></li>
+          <li><a href="./Errors/error404.html">404 Not Found</a></li>
+          <li><a href="./Errors/maintanance.html">Maintenance</a></li>
+        </ul>
+      </li>
+      <li class="sidebar-heading">Layout</li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-cog"></i>
+            <span>Layout Options</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Layout Option 1</li>
+          <li>Layout Option 2</li>
+          <li>Layout Option 3</li>
+          <li>Layout Option 4</li>
+          <li>Layout Option 5</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-columns"></i>
+            <span>Sidebars</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Sidebar Item 1</li>
+          <li>Sidebar Item 2</li>
+          <li>Sidebar Item 3</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-arrows-alt-h"></i>
+            <span>Topbar</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Topbar Item 1</li>
+          <li>Topbar Item 2</li>
+        </ul>
+      </li>
+      <li class="sidebar-heading">Components</li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-layer-group"></i>
+            <span>Base UI</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Base UI Item 1</li>
+          <li>Base UI Item 2</li>
+          <li>Base UI Item 3</li>
+          <li>Base UI Item 4</li>
+          <li>Base UI Item 5</li>
+          <li>Base UI Item 6</li>
+          <li>Base UI Item 7</li>
+          <li>Base UI Item 8</li>
+          <li>Base UI Item 9</li>
+          <li>Base UI Item 10</li>
+          <li>Base UI Item 11</li>
+          <li>Base UI Item 12</li>
+          <li>Base UI Item 13</li>
+          <li>Base UI Item 14</li>
+          <li>Base UI Item 15</li>
+          <li>Base UI Item 16</li>
+          <li>Base UI Item 17</li>
+          <li>Base UI Item 18</li>
+          <li>Base UI Item 19</li>
+          <li>Base UI Item 20</li>
+          <li>Base UI Item 21</li>
+          <li>Base UI Item 22</li>
+          <li>Base UI Item 23</li>
+          <li>Base UI Item 24</li>
+          <li>Base UI Item 25</li>
+          <li>Base UI Item 26</li>
+          <li>Base UI Item 27</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-chart-pie"></i>
+            <span>Charts</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Chart Item 1</li>
+          <li>Chart Item 2</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-edit"></i>
+            <span>Forms</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Form Item 1</li>
+          <li>Form Item 2</li>
+          <li>Form Item 3</li>
+          <li>Form Item 4</li>
+          <li>Form Item 5</li>
+          <li>Form Item 6</li>
+          <li>Form Item 7</li>
+          <li>Form Item 8</li>
+          <li>Form Item 9</li>
+          <li>Form Item 10</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-table"></i>
+            <span>Tables</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Table Item 1</li>
+          <li>Table Item 2</li>
+          <li>Table Item 3</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-icons"></i>
+            <span>Icons</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Icon Item 1</li>
+          <li>Icon Item 2</li>
+          <li>Icon Item 3</li>
+          <li>Icon Item 4</li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-map-marked-alt"></i>
+            <span>Maps</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Map Item 1</li>
+          <li>Map Item 2</li>
+        </ul>
+      </li>
+      <li class="sidebar-heading">Menu Items</li>
+      <li class="has-dropdown">
+        <div class="item-header">
+          <div class="item-main">
+            <i class="fas fa-sitemap"></i>
+            <span>Menu Levels</span>
+          </div>
+          <i class="fas fa-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown">
+          <li>Menu Level 1</li>
+          <li>Menu Level 2</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Sidebar Backdrop (Mobile Only) -->
+  <div class="sidebar-backdrop"></div>
+
+  <div class="main-area">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <div class="navbar-left">
+        <i class="fas fa-bars sidebar-toggle"></i>
+
+        <div class="search-bar">
+          <input type="text" placeholder="Quick Search..." />
+          <i class="fas fa-search"></i>
+        </div>
+
+        <div class="menu-item">
+          Loot Box
+          <i class="fas fa-chevron-down arrow"></i>
+          <ul class="dropdown-menu">
+            <li>Secret Identity</li>
+            <li>Control Penal</li>
+            <li>Help Squad</li>
+          </ul>
+        </div>
+
+        <div class="menu-item mega-menu">
+          Mega Menu
+          <i class="fas fa-chevron-down arrow"></i>
+
+          <div class="mega-menu-dropdown">
+
+            <!-- Column 1 -->
+            <div class="mega-col col-1">
+              <div class="mega-header">Dashboard & Analytics</div>
+              <ul>
+                <li>Sales Dashboard</li>
+                <li>Marketing Dashboard</li>
+                <li>Finance Overview</li>
+                <li>User Analytics</li>
+                <li>Traffic Insights</li>
+              </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="mega-col col-2">
+              <div class="mega-header">Project Management</div>
+              <ul>
+                <li>Kanban Workflow</li>
+                <li>Project Timeline</li>
+                <li>Task Management</li>
+                <li>Team Members</li>
+                <li>Assignments</li>
+              </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="mega-col col-3 user-management-col">
+              <div class="mega-header">User Management</div>
+              <ul>
+                <li>User Profiles</li>
+                <li>Access Control</li>
+                <li>Security Settings</li>
+                <li>User Groups</li>
+                <li>Authentication</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- NAVBAR RIGHT -->
+      <div class="navbar-right">
+
+        <!-- Settings -->
+        <div class="icon-btn"><i class="fas fa-cog"></i></div>
+
+        <!-- Dark mode -->
+       <div class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </div>
+
+        <!-- Language Dropdown -->
+        <div class="icon-btn language-dropdown">
+          <img src="https://flagsapi.com/US/flat/24.png" class="flag-icon" />
+          <span>EN</span>
+          <ul class="dropdown-menu lang-menu">
+            <li data-flag="US"><img src="https://flagsapi.com/US/flat/24.png"> English</li>
+            <li data-flag="PK"><img src="https://flagsapi.com/PK/flat/24.png"> Urdu</li>
+            <li data-flag="SA"><img src="https://flagsapi.com/SA/flat/24.png"> Arabic</li>
+            <li data-flag="FR"><img src="https://flagsapi.com/FR/flat/24.png"> French</li>
+            <li data-flag="DE"><img src="https://flagsapi.com/DE/flat/24.png"> German</li>
+            <li data-flag="IN"><img src="https://flagsapi.com/IN/flat/24.png"> Hindi</li>
+          </ul>
+        </div>
+
+        <!-- Notification -->
+        <div class="icon-btn">
+          <i class="fas fa-bell"></i>
+        </div>
+
+        <!-- Fullscreen -->
+        <div class="icon-btn" id="fullscreenBtn">
+          <i class="fas fa-expand"></i>
+        </div>
+
+        <!-- User Profile -->
+        <div class="profile-area">
+          <img src="../images/WhatsApp Image 2025-11-26 at 1.04.17 PM.jpeg" alt="">
+          <!-- <img src="https://i.pravatar.cc/40" class="profile-img" /> -->
+          <span class="profile-name">Farhan</span>
+          <i class="fas fa-chevron-down"></i>
+          <ul class="dropdown-menu profile-menu">
+            <li class="menu-title">Welcome Back!</li>
+            <li><i class="fas fa-user"></i> Profile</li>
+            <li><i class="fas fa-bell"></i> Notifications</li>
+            <li><i class="fas fa-wallet"></i> Balance: $985.25</li>
+            <li><i class="fas fa-cog"></i> Account Settings</li>
+            <li><i class="fas fa-life-ring"></i> Support Center</li>
+            <li><i class="fas fa-lock"></i> Lock Screen</li>
+            <li><i class="fas fa-sign-out-alt"></i> Log Out</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sub-Navbar / Breadcrumb -->
+    <div class="sub-navbar">
+      <div class="welcome-text">Welcome</div>
+      <div class="breadcrumb">Dhonu &gt; Dashboard &gt; Welcome</div>
+    </div>
+
+    <div class="main-content" id="main-content">
+      <div class="dashboard-grid">
+
+        <!-- LEFT SIDE — 4 Cards -->
+        <div class="stats-grid">
+          <!-- 1 — Total Orders -->
+          <div class="card">
+            <div class="card-title">Total Orders</div>
+            <div class="card-middle">
+              <div class="icon bg-blue"><i class="fa-solid fa-bag-shopping"></i></div>
+              <div class="number">687.30k</div>
+            </div>
+            <div class="card-bottom">
+              <span class="percentage">+5.42%</span>
+              <span class="bottom-text">Since last month</span>
+            </div>
+          </div>
+
+          <!-- 2 — Total Revenue -->
+          <div class="card">
+            <div class="card-title">Total Revenue</div>
+            <div class="card-middle">
+              <div class="icon bg-green"><i class="fa-solid fa-dollar-sign"></i></div>
+              <div class="number">$2.50M</div>
+            </div>
+            <div class="card-bottom">
+              <span class="percentage">+8.76%</span>
+              <span class="bottom-text">Since last month</span>
+            </div>
+          </div>
+
+          <!-- 3 — Active Customers -->
+          <div class="card">
+            <div class="card-title">Active Customers</div>
+            <div class="card-middle">
+              <div class="icon bg-yellow"><i class="fa-regular fa-user"></i></div>
+              <div class="number">54.60k</div>
+            </div>
+            <div class="card-bottom">
+              <span class="percentage">+2.13%</span>
+              <span class="bottom-text">Since last month</span>
+            </div>
+          </div>
+
+          <!-- 4 — Conversion Rate -->
+          <div class="card">
+            <div class="card-title">Conversion Rate</div>
+            <div class="card-middle">
+              <div class="icon bg-lightblue"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="number">4.87%</div>
+            </div>
+            <div class="card-bottom">
+              <span class="percentage">+1.28%</span>
+              <span class="bottom-text">Since last week</span>
+            </div>
+          </div>
+        </div>
+
+        <!-------------------- RIGHT SIDE — Chart ------------------>
+        <section class="card performance-card">
+          <div class="card-header">
+            <h1>Business Performance Overview</h1>
+            <div class="button-group">
+              <button id="importBtn" class="ghost-btn">Import</button>
+              <button id="exportBtn" class="primary-btn">Export</button>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </section>
+
+      </div>
+      <!-- Third Row: Three Side-by-Side Cards -->
+
+      <!-- Row Container for all 3 cards -->
+      <div class="dashboard-row">
+
+        <!------------ Customer Engagement Card ------------->
+        <div class="card engagement-card">
+          <div class="card-header">
+            <h2>Customer Engagement Overview</h2>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="engagementChart"></canvas>
+          </div>
+        </div>
+
+
+        <!------------------- Goal Achievement Card ------------------------->
+        <div class="card goals-card">
+          <div class="goal-header">
+            <h4>Goal Achievement Metrics</h4>
+          </div>
+
+          <div class="progress-container">
+            <canvas id="concentricCanvas"></canvas>
+          </div>
+
+          <!-- Goal Table -->
+          <div class="goal-table-wrapper">
+            <div class="goal-table">
+              <div class="goal-row header">
+                <span>Goal</span>
+                <span>Completed</span>
+                <span>Target</span>
+                <span>Progress</span>
+              </div>
+
+              <div class="goal-row">
+                <span>Sales Target</span>
+                <span>82,450</span>
+                <span>100,000</span>
+                <span>82%</span>
+              </div>
+
+              <div class="goal-row">
+                <span>Marketing Reach</span>
+                <span>66,200</span>
+                <span>100,000</span>
+                <span>66%</span>
+              </div>
+
+              <div class="goal-row">
+                <span>Product Launch Readiness</span>
+                <span>74%</span>
+                <span>Final QA Pending</span>
+                <span>74%</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-------------------- Regional Sales Distribution (Map) Card ---------------------------->
+        <div class="card map-card">
+          <div class="card-header map-header">
+            <h2>Regional Sales Distribution</h2>
+
+            <div class="map-controls">
+              <button class="map-zoom-btn" id="zoomIn">+</button>
+              <button class="map-zoom-btn" id="zoomOut">-</button>
+            </div>
+          </div>
+
+          <div id="usMap" aria-label="US sales choropleth map"></div>
+
+          <div class="map-legend">
+            <div class="legend-item">
+              <span class="legend-swatch ny"></span>
+              <span>New York: 890</span>
+            </div>
+
+            <div class="legend-item">
+              <span class="legend-swatch tx"></span>
+              <span>Texas: 320</span>
+            </div>
+
+            <div class="legend-item">
+              <span class="legend-swatch ca"></span>
+              <span>California: 650</span>
+            </div>
+
+            <div class="legend-item">
+              <span class="legend-swatch fl"></span>
+              <span>Florida: 470</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!---this tag for dashboard closing----->
+
+      <!-- Analytics + Top Countries Container -->
+      <div class="analytics-row">
+
+        <!-- Page Analytics Card -->
+        <div class="card analytics-card">
+
+          <!-- Header -->
+          <div class="analytics-header">
+            <h2>Page Analytics Overview</h2>
+
+            <div class="analytics-controls">
+
+              <!-- Entries Dropdown -->
+              <div class="entries-box">
+                <span id="entriesValue">5</span>
+                <i class="fa-solid fa-chevron-down"></i>
+
+                <ul class="entries-dropdown">
+                  <li data-val="5">5</li>
+                  <li data-val="10">10</li>
+                  <li data-val="15">15</li>
+                  <li data-val="20">20</li>
+                  <li data-val="50">50</li>
+                </ul>
+              </div>
+
+              <!-- Search -->
+              <input type="text" id="searchInput" placeholder="Search pages..." />
+            </div>
+          </div>
+
+          <!-- Table -->
+          <div class="table-wrapper">
+            <table class="analytics-table">
+              <thead>
+                <tr>
+                  <th>Page Path <i class="fa-solid fa-sort"></i></th>
+                  <th>Top Referral Source <i class="fa-solid fa-sort"></i></th>
+                  <th>Page Views <i class="fa-solid fa-sort"></i></th>
+                  <th>Avg Time on Page <i class="fa-solid fa-sort"></i></th>
+                  <th>Bounce Rate <i class="fa-solid fa-sort"></i></th>
+                  <th>Conversion Rate <i class="fa-solid fa-sort"></i></th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+
+              <tbody id="analyticsBody">
+                <!-- JS will fill rows -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Footer -->
+          <div class="analytics-footer">
+            <span id="entriesInfo">Showing 1 to 5 of 12 entries</span>
+
+            <div class="pagination">
+              <button class="page-btn" id="prevPage">&lt;</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn" id="nextPage">&gt;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Top Countries Card -->
+        <div class="card top-countries-card">
+          <div class="country-header">
+            <h2>Top Countries</h2>
+          </div>
+
+          <div class="countries-list">
+  <div class="country-item">
+    <img src="../images/us.avif" class="country-flag">
+    <span class="country-name">United States</span>
+    <span class="country-stats">
+      <span class="percentage">2.3%</span>
+      <span class="count">1,450</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/uk.png" class="country-flag">
+    <span class="country-name">United Kingdom</span>
+    <span class="country-stats">
+      <span class="percentage">1.2%</span>
+      <span class="count">980</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/india.avif" alt="India" class="country-flag">
+    <span class="country-name">India</span>
+    <span class="country-stats">
+      <span class="percentage">3.8%</span>
+      <span class="count">2,340</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/canda.avif" alt="Canada" class="country-flag">
+    <span class="country-name">Canada</span>
+    <span class="country-stats">
+      <span class="percentage">1.5%</span>
+      <span class="count">740</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/astrula.avif" alt="Australia" class="country-flag">
+    <span class="country-name">Australia</span>
+    <span class="country-stats">
+      <span class="percentage">0.8%</span>
+      <span class="count">560</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/germany.svg" alt="Germany" class="country-flag">
+    <span class="country-name">Germany</span>
+    <span class="country-stats">
+      <span class="percentage">2.9%</span>
+      <span class="count">1,120</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/fracne.svg" alt="France" class="country-flag">
+    <span class="country-name">France</span>
+    <span class="country-stats">
+      <span class="percentage">1.0%</span>
+      <span class="count">845</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/japan.jpg" alt="Japan" class="country-flag">
+    <span class="country-name">Japan</span>
+    <span class="country-stats">
+      <span class="percentage">4.1%</span>
+      <span class="count">1,980</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/KSA.webp" alt="Saudi Arabia" class="country-flag">
+    <span class="country-name">Saudi Arabia</span>
+    <span class="country-stats">
+      <span class="percentage">0.7%</span>
+      <span class="count">610</span>
+    </span>
+  </div>
+  <div class="country-item">
+    <img src="../images/UAE.avif" alt="UAE" class="country-flag">
+    <span class="country-name">UAE</span>
+    <span class="country-stats">
+      <span class="percentage">3.6%</span>
+      <span class="count">1,305</span>
+    </span>
+  </div>
+</div>
+
+        </div>
+      </div>
+      <!-----------------Foooter-------------------->
+      <footer class="footer">
+        © 2025 Dhonu By Coderthemes
+      </footer>
+
+
+
+      <!-- Required JS Libraries -->
+      <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/topojson@3"></script>
+
+      <!-- Dashboard JS -->
+      <script src="../scripts/script.js"></script>
+      <script src="../scripts/loader.js"></script>
+      <script src="../scripts/chat.js"></script>
+      <script src="../scripts/inbox.js"></script>
+      <script src="../scripts/darkmood.js"></script>
+      <script src="../scripts/faq.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issue Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/issuetracker.css">
+</head>
+<body>
+   <div class="issue-tracker-wrapper">
+    <div class="invoice-page">
+        <div class="invoice-header">
+            <div class="search-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Search issues...">
+            </div>
+            <button class="add-new-issue">Add New Issues</button>
+        </div>
+        <div class="invoice-table-card">
+ <div class="invoice-table-wrapper">
+<table class="invoice-table">
+  <tbody>
+    <!-- Row 1 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-orange">In Progress</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-104</div>
+        <div class="issue-title">User profile update not saving on mobile devices</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-1.jpg" alt=""></div>
+        <div class="user-name">Jason Lee</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 10.02.2025</div>
+        <div>Due: 15.02.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">Mobile</button>
+        <button class="small-btn">UI</button>
+         <button class="small-btn">Urgent</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill orange" style="width: 60%;"></div>
+        </div>
+        <span>60%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i> 12</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>3</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 2 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-orange">Open</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-105</div>
+        <div class="issue-title">Payment gateway fails to respond on checkout</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-6.jpg" alt=""></div>
+        <div class="user-name">Sophia Mendes</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 14.02.2025</div>
+        <div>Due: 20.02.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">Payment</button>
+         <button class="small-btn">Critical</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill red" style="width: 25%;"></div>
+        </div>
+        <span>25%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>8</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>2</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 3 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-green">Resolved</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-106</div>
+        <div class="issue-title">Dark mode breaks UI on dashboard view</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-1.jpg" alt=""></div>
+        <div class="user-name">Mason Clark</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 07.02.2025</div>
+        <div>Due: 14.02.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">UI</button>
+        <button class="small-btn">Enhacement</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill green" style="width: 100%;"></div>
+        </div>
+        <span>100%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>15</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>1</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 4 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-blue">Review</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-107</div>
+        <div class="issue-title">Push notifications are delayed by 5-10 minutes</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-5.jpg" alt=""></div>
+        <div class="user-name">Olivia Stone</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 17.11.2025</div>
+        <div>Due: 20.11.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">Notification</button>
+         <button class="small-btn">Backend</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill blue" style="width: 40%;"></div>
+        </div>
+        <span>40%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>5</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>0</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 5 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-pink">Pending</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-108</div>
+        <div class="issue-title">Contact page returns 404 after deployment</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-6.jpg" alt=""></div>
+        <div class="user-name">Daniel Reed</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 09.02.2025</div>
+        <div>Due: 15.02.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">Deployemnt</button>
+        <button class="small-btn">Routing</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill pink" style="width: 30%;"></div>
+        </div>
+        <span>30%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>2</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>1</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 6 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-yellow">In Review</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-109</div>
+        <div class="issue-title">Export to PDF does not include chart section</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-5.jpg" alt=""></div>
+        <div class="user-name">Nathan White</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 12.02.2025</div>
+        <div>Due: 18.02.2025</div>
+      </td>
+      
+      <td class="small-buttons-cell">
+        <button class="small-btn">Export</button>
+         <button class="small-btn">Chart</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill yellow" style="width: 50%;"></div>
+        </div>
+        <span>50%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>6</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>2</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 7 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-orange">Open</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-110</div>
+        <div class="issue-title">Search bar does not return any results for valid keywords</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-3.jpg" alt=""></div>
+        <div class="user-name">Emma Watson</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 13.02.2025</div>
+        <div>Due: 18.02.2025</div>
+      </td>
+     
+      <td class="small-buttons-cell">
+        <button class="small-btn">Search</button>
+         <button class="small-btn">Bugs</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill orange" style="width: 20%;"></div>
+        </div>
+        <span>20%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>4</td>
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>0</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+
+    <!-- Row 8 -->
+    <tr>
+      <td class="badge-cell"><span class="badge badge-yellow">In Progress</span></td>
+      <td class="issue-cell">
+        <div class="issue-id">ISSUE-111</div>
+        <div class="issue-title">Email verification link expires instantly after signup</div>
+      </td>
+      <td class="user-cell">
+        <div class="avatar-circle"><img src="../images/user-1.jpg" alt=""></div>
+        <div class="user-name">Ava Johnson</div>
+      </td>
+      <td class="dates-cell">
+        <div>Created: 10.02.2025</div>
+        <div>Due: 15.02.2025</div>
+      </td>
+    
+      <td class="small-buttons-cell">
+        <button class="small-btn">Authentication</button>
+        <button class="small-btn">Hight Proiraty</button>
+      </td>
+      <td class="progress-cell">
+        <div class="progress-bar">
+          <div class="progress-fill yellow" style="width: 45%;"></div>
+        </div>
+        <span>45%</span>
+      </td>
+      <td class="comments-cell"><i class="far fa-comment"></i>6</td>
+      
+      <td class="files-cell"><i class="ri-attachment-line text-muted me-1"></i>1</td>
+      <td class="actions-cell">
+        <button class="icon-btn view"><i class="fas fa-eye"></i></button>
+        <button class="icon-btn edit"><i class="fas fa-pencil-alt"></i></button>
+        <button class="icon-btn delete"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+
+            <div class="table-footer">
+                <div class="footer-text">Showing 1 to 8 of 10 issues</div>
+                <div class="pagination">
+                     <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+      <!-----------------Foooter-------------------->
+      <footer class="footer">
+        © 2025 Dhonu By Coderthemes
+      </footer>
+
+   
+</body>
+</html>

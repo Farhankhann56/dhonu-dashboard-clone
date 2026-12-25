@@ -1,0 +1,633 @@
+/* styles.css */
+.invoice-wrapper *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.invoice-wrapper {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.invoice-wrapper {
+    display: flex;
+    align-items: flex-start;
+}
+
+.invoice-wrapper .invoice-container {
+    width: 918px;
+    height: 1170px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    padding: 40px;
+}
+
+.invoice-wrapper .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.invoice-wrapper .logo img {
+   width: 114px;
+   height: 24px;
+}
+
+.invoice-wrapper .invoice-info {
+    text-align: right;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.invoice-wrapper .status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.invoice-wrapper .status.pending {
+    background: #ffeaa7;
+    color: #fdcb6e;
+}
+
+.invoice-wrapper .invoice-info h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2d3436;
+}
+
+.invoice-wrapper .edit-btn {
+    background: #fdcb6e;
+    color: #2d3436;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background 0.2s;
+    margin-left: auto;
+}
+
+.invoice-wrapper .edit-btn:hover {
+    background: #fdcd6e;
+}
+
+.invoice-wrapper .qr-code {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+}
+
+.invoice-wrapper .qr-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.invoice-wrapper .from-to-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.invoice-wrapper .from, .invoice-wrapper .to {
+    flex: 1;
+}
+
+.invoice-wrapper .from {
+    padding-right: 40px;
+    border-right: 1px solid #e9ecef;
+}
+
+.invoice-wrapper .to {
+    padding-left: 40px;
+}
+
+.invoice-wrapper .from h3, .invoice-wrapper .to h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #636e72;
+    margin-bottom: 8px;
+}
+
+.invoice-wrapper .name {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.invoice-wrapper .from p, .invoice-wrapper .to p {
+    font-size: 13px;
+    color: #636e72;
+    margin-bottom: 2px;
+}
+
+.invoice-wrapper .dates-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.invoice-wrapper .date-item {
+    flex: 1;
+}
+
+.invoice-wrapper .date-item h4 {
+    font-size: 12px;
+    color: #636e72;
+    margin-bottom: 4px;
+}
+
+.invoice-wrapper .date-item p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.invoice-wrapper .table-section {
+    flex: 1;
+}
+
+.invoice-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.invoice-wrapper th, .invoice-wrapper td {
+    padding: 12px 8px;
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.invoice-wrapper th {
+    font-weight: 600;
+    color: #636e72;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.invoice-wrapper th:first-child, .invoice-wrapper td:first-child {
+    width: 40px;
+    text-align: center;
+}
+
+.invoice-wrapper th:nth-child(2), .invoice-wrapper td:nth-child(2) {
+    width: 300px;
+}
+
+.invoice-wrapper th:nth-child(3), .invoice-wrapper td:nth-child(3),
+.invoice-wrapper th:nth-child(4), .invoice-wrapper td:nth-child(4),
+.invoice-wrapper th:nth-child(5), .invoice-wrapper td:nth-child(5) {
+    width: 100px;
+    text-align: center;
+}
+
+/* SUMMARY RIGHT */
+.invoice-wrapper .summary-right {
+
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-end; 
+    gap: 20px; 
+    margin-top: 15px;
+}
+
+.invoice-wrapper .summary-right p {
+    display: flex;
+    justify-content: space-between; 
+    width: 200px; 
+    font-size: 13px;
+    color: #555;
+}
+
+/* TOTAL ROW */
+.invoice-wrapper .total-row td {
+    border-top: 1px solid #000; 
+    padding-top: 12px;
+    text-align: right;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+.invoice-wrapper .action-buttons-wrapper {
+    width: 251px;
+    height: 236px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 10px;
+    margin-right: 10px;
+
+}
+
+.invoice-wrapper .action-buttons-wrapper button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.invoice-wrapper .print-btn {
+    background: #74b9ff;
+    color: white;
+}
+
+.invoice-wrapper .download-btn {
+    background: #00b894;
+    color: white;
+}
+
+.invoice-wrapper .send-btn {
+    background: #e17055;
+    color: white;
+}
+
+.invoice-wrapper .action-buttons-wrapper button:hover {
+    opacity: 0.9;
+}
+
+/* NOTE BOX FIX */
+
+.invoice-wrapper .note-box {
+    width: 729px;
+    height: 43px;
+    background-color: aqua;
+    margin: 120px auto 0 auto; 
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    float: none;
+    clear: both;
+    position: relative;
+}
+
+.invoice-wrapper .note-box p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    text-align: center;
+    width: 100%;
+}
+
+.invoice-wrapper .thankyou-section {
+    text-align: left;
+    margin-top: 30px;
+    margin-bottom: 0px;
+}
+
+.invoice-wrapper .thanks-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.invoice-wrapper .signature-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+.invoice-wrapper .sign-img{
+    width: 176px;
+    height: 76px;
+}
+
+
+.invoice-wrapper .signature-label {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Responsive adjustments if needed, but fixed size */
+@media (max-width: 1100px) {
+    .invoice-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .invoice-wrapper .action-buttons-wrapper {
+        width: 100%;
+        max-width: 251px;
+        height: auto;
+    }
+}
+
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+
+@media (max-width: 768px) {
+  
+    .invoice-wrapper {
+        width: 100%;
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .invoice-wrapper .invoice-container {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 20px 15px;
+        border-radius: 6px;
+    }
+
+    .invoice-wrapper .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .invoice-wrapper .logo img {
+        width: 100px;
+        height: 21px;
+    }
+
+    .invoice-wrapper .invoice-info {
+        text-align: left;
+        margin-left: 0;
+    }
+
+    .invoice-wrapper .invoice-info h1 {
+        font-size: 20px;
+    }
+
+    .invoice-wrapper .edit-btn {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+
+    .invoice-wrapper .qr-code {
+        width: 60px;
+        height: 60px;
+    }
+
+    .invoice-wrapper .qr-img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .invoice-wrapper .from-to-section {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 15px;
+    }
+
+    .invoice-wrapper .from, .invoice-wrapper .to {
+        flex: none;
+        padding: 0;
+    }
+
+    .invoice-wrapper .from {
+        border-right: none;
+        border-bottom: 1px solid #e9ecef;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .invoice-wrapper .from h3, .invoice-wrapper .to h3 {
+        font-size: 13px;
+    }
+
+    .invoice-wrapper .from p, .invoice-wrapper .to p {
+        font-size: 12px;
+    }
+
+    .invoice-wrapper .dates-section {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .invoice-wrapper .date-item {
+        flex: none;
+    }
+
+    .invoice-wrapper .date-item h4 {
+        font-size: 11px;
+    }
+
+    .invoice-wrapper .date-item p {
+        font-size: 13px;
+    }
+
+    .invoice-wrapper .table-section {
+        overflow-x: auto;
+    }
+
+    .invoice-wrapper table {
+        font-size: 12px;
+        min-width: 500px; /* Ensure table doesn't collapse too much */
+    }
+
+    .invoice-wrapper th, .invoice-wrapper td {
+        padding: 10px 6px;
+    }
+
+    .invoice-wrapper th:nth-child(2), .invoice-wrapper td:nth-child(2) {
+        width: 200px;
+    }
+
+    .invoice-wrapper .summary-right {
+        align-items: flex-start;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .invoice-wrapper .summary-right p {
+        width: 100%;
+        justify-content: flex-end;
+        font-size: 12px;
+    }
+
+    .invoice-wrapper .action-buttons-wrapper {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        padding: 15px;
+        order: 2; /* Move to bottom in flex column */
+        gap: 8px;
+    }
+
+    .invoice-wrapper .action-buttons-wrapper button {
+        padding: 14px;
+        font-size: 15px; /* Touch-friendly */
+    }
+
+    .invoice-wrapper .note-box {
+        width: 100%;
+        height: auto;
+        min-height: 43px;
+        margin: 80px auto 0 auto;
+        padding: 12px 15px;
+    }
+
+    .invoice-wrapper .note-box p {
+        font-size: 13px;
+    }
+
+    .invoice-wrapper .thankyou-section {
+        margin-top: 20px;
+    }
+
+    .invoice-wrapper .thanks-text {
+        font-size: 15px;
+    }
+
+    .invoice-wrapper .signature-wrapper {
+        align-items: flex-start;
+    }
+
+    .invoice-wrapper .company-logo img {
+        width: 140px;
+    }
+
+    .invoice-wrapper .signature-label {
+        font-size: 13px;
+    }
+}
+
+/* Mobile only (480px and smaller) */
+@media (max-width: 480px) {
+    .invoice-wrapper {
+        padding: 5px;
+        font-size: 14px;
+    }
+
+    .invoice-wrapper .invoice-container {
+        padding: 15px 10px;
+    }
+
+    .invoice-wrapper .header {
+        gap: 10px;
+    }
+
+    .invoice-wrapper .logo img {
+        width: 90px;
+        height: 19px;
+    }
+
+    .invoice-wrapper .invoice-info h1 {
+        font-size: 18px;
+    }
+
+    .invoice-wrapper .edit-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .invoice-wrapper .qr-code {
+        width: 50px;
+        height: 50px;
+    }
+
+    .invoice-wrapper .qr-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .invoice-wrapper .from-to-section {
+        gap: 15px;
+    }
+
+    .invoice-wrapper .from h3, .invoice-wrapper .to h3 {
+        font-size: 12px;
+    }
+
+    .invoice-wrapper .from p, .invoice-wrapper .to p {
+        font-size: 11px;
+    }
+
+    .invoice-wrapper .dates-section {
+        gap: 10px;
+    }
+
+    .invoice-wrapper .date-item h4 {
+        font-size: 10px;
+    }
+
+    .invoice-wrapper .date-item p {
+        font-size: 12px;
+    }
+
+    .invoice-wrapper table {
+        font-size: 11px;
+        min-width: 450px;
+    }
+
+    .invoice-wrapper th, .invoice-wrapper td {
+        padding: 8px 4px;
+    }
+
+    .invoice-wrapper .summary-right p {
+        font-size: 11px;
+    }
+
+    .invoice-wrapper .action-buttons-wrapper {
+        padding: 12px;
+        gap: 6px;
+    }
+
+    .invoice-wrapper .action-buttons-wrapper button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .invoice-wrapper .note-box {
+        margin: 60px auto 0 auto;
+        padding: 10px 12px;
+    }
+
+    .invoice-wrapper .note-box p {
+        font-size: 12px;
+    }
+
+    .invoice-wrapper .thanks-text {
+        font-size: 14px;
+    }
+
+    .invoice-wrapper .company-logo img {
+        width: 120px;
+    }
+
+    .invoice-wrapper .signature-label {
+        font-size: 12px;
+    }
+}
